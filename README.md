@@ -1,4 +1,4 @@
 # dotfiles
 
-# ghostty
+## ghostty
 - ghostty settings file
